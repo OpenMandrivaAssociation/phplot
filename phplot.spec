@@ -1,7 +1,7 @@
 Summary:	Dynamic plots, charts, and graphs in PHP
 Name:		phplot
 Version:	6.2.0
-Release:	1
+Release:	2
 License:	BSD
 Group:		Networking/Other
 URL:		https://phplot.sourceforge.net/
